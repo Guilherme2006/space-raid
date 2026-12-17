@@ -1,15 +1,17 @@
 {
-  "id": "meu-jogo",
-  "nome": "Meu Jogo",
-  "frase": "Uma frase curta que dá vontade de jogar.",
-  "descricao": "Conte em um ou dois parágrafos como é o jogo. Diga se precisa de internet ou de conta.\n\nEste é o segundo parágrafo.",
+  "id": "space-raid",
+  "nome": "Space Raid",
+  "frase": "Nave, tiros e meteoros: abra caminho pelo espaço antes que o combustível acabe.",
+  "descricao": "Space Raid é um jogo de nave 2D no estilo dos fliperamas. Desvie dos meteoros, derrube as naves inimigas e destrua a ponte no fim de cada nível para seguir em frente.\n\nO combustível acaba rápido: pegue os galões no caminho, recupere o escudo e use o tiro duplo. Com o turbo, você avança mais rápido.\n\nSeus melhores resultados ficam no ranking do seu aparelho. Não precisa de internet nem de conta. Em português e inglês, com teclado no PC e toque no celular.\n\nBaseado no Space Raid de Superzer0 (licença MIT). Arte de Kenney. Música: Frozen Jam, de Elle Trudgett (CC BY 3.0).",
   "novidades": [
     "Primeira versão."
   ],
   "capa": "imagens/capa.jpg",
   "telas": [
     "imagens/tela1.jpg",
-    "imagens/tela2.jpg"
+    "imagens/tela2.jpg",
+    "imagens/tela3.jpg",
+    "imagens/tela4.jpg"
   ],
-  "programa": "MeuJogo.exe"
+  "programa": "SpaceRaid.exe"
 }
